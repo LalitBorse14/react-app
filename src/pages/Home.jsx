@@ -22,7 +22,7 @@ export default function Home(){
           <div className="flex space-x-6">
             <div className="flex items-center space-x-2">
               <i className="ri-phone-line text-[#00A300] text-xl"></i>
-              <span>Call Us: <br /><strong> <a href="tel:+917709442362" className="text-gray-800"> +91 7709442362</a></strong></span>
+              <span>Call Us: <br /><strong> <a href="tel:+917020708861" className="text-gray-800"> +91 7020708861</a></strong></span>
             </div>
             <div className="flex items-center space-x-2">
               <i className="ri-mail-line text-[#00A300] text-xl"></i>
