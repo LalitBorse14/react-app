@@ -80,7 +80,7 @@ export default function Contact() {
               <strong>Email Us:</strong><br />
               <a href="mailto:panditsiddhant2000@gmail.com" className="text-black hover:underline">panditsiddhant2000@gmail.com</a><br />
               <strong>Call Us:</strong><br />
-              <a href="tel:+917709442362" className="text-black hover:underline">+91 7709442362</a>
+              <a href="tel:+917020708861" className="text-black hover:underline">+91 7020708861</a>
             </p>
           </div>
 
