@@ -13,7 +13,7 @@ export default function About(){
             <h1 className="text-xl font-bold text-gray-800"><span className="text-[#00A300]">Agri</span> Trade Global</h1>
           </div>
           <div className="flex space-x-6">
-            <div className="flex items-center space-x-2"><i className="ri-phone-line text-[#00A300] text-xl"></i><span>Call Us: <br /><strong> <a href="tel:+917709442362" className="text-gray-800"> +91 7709442362</a></strong></span></div>
+            <div className="flex items-center space-x-2"><i className="ri-phone-line text-[#00A300] text-xl"></i><span>Call Us: <br /><strong> <a href="tel:+917020708861" className="text-gray-800"> +91 7020708861</a></strong></span></div>
             <div className="flex items-center space-x-2"><i className="ri-mail-line text-[#00A300] text-xl"></i><span>Email Us: <br /><strong> <a href="mailto:panditsiddhant2000@gmail.com" className="text-gray-800">panditsiddhant2000@gmail.com</a></strong></span></div>
             <div className="flex items-center space-x-2"><i className="ri-time-line text-[#00A300] text-xl"></i><span>Opening Hours: <br /><strong className="text-gray-800">Mon - Sat: 9am - 7pm</strong></span></div>
           </div>
